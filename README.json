@@ -15,11 +15,11 @@
             "id": 160083795,
             "language": "C++",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-30T09:38:42Z",
-            "open_issues": 749,
+            "last_commit": "2026-12-02T13:58:43Z",
+            "open_issues": 746,
             "owner": "SerenityOS",
             "repo": "serenity",
-            "stars": 34056,
+            "stars": 34059,
             "topics": [
               "browser",
               "c-plus-plus",
@@ -65,11 +65,11 @@
             "id": 34275705,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-30T18:17:36Z",
+            "last_commit": "2026-12-02T07:17:47Z",
             "open_issues": 183,
             "owner": "redox-os",
             "repo": "redox",
-            "stars": 16770,
+            "stars": 16773,
             "topics": [
               "bsd",
               "freebsd",
@@ -103,10 +103,10 @@
             "language": "Rust",
             "license": "NOASSERTION",
             "last_commit": "2026-11-18T20:36:56Z",
-            "open_issues": 213,
+            "open_issues": 212,
             "owner": "bottlerocket-os",
             "repo": "bottlerocket",
-            "stars": 9708,
+            "stars": 9710,
             "topics": [
               "containers",
               "linux",
@@ -132,7 +132,7 @@
             "open_issues": 41,
             "owner": "FreeRTOS",
             "repo": "FreeRTOS",
-            "stars": 8026,
+            "stars": 8032,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:53.298Z"
@@ -179,7 +179,7 @@
             "open_issues": 88,
             "owner": "ravynsoft",
             "repo": "ravynos",
-            "stars": 7115,
+            "stars": 7116,
             "topics": [
               "c",
               "cocoa",
@@ -215,7 +215,7 @@
             "open_issues": 60,
             "owner": "klange",
             "repo": "toaruos",
-            "stars": 6863,
+            "stars": 6864,
             "topics": [
               "aarch64",
               "armv8",
@@ -252,11 +252,11 @@
             "id": 36428094,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T00:58:19Z",
-            "open_issues": 227,
+            "last_commit": "2026-12-01T23:13:15Z",
+            "open_issues": 230,
             "owner": "tock",
             "repo": "tock",
-            "stars": 6520,
+            "stars": 6521,
             "topics": [
               "arm",
               "cortex-m",
@@ -290,7 +290,7 @@
             "open_issues": 24,
             "owner": "cia-foundation",
             "repo": "TempleOS",
-            "stars": 4989,
+            "stars": 4988,
             "topics": [
               "cia",
               "holyc",
@@ -313,8 +313,8 @@
             "id": 181022316,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T18:04:30Z",
-            "open_issues": 420,
+            "last_commit": "2026-12-02T04:56:22Z",
+            "open_issues": 421,
             "owner": "unikraft",
             "repo": "unikraft",
             "stars": 3953,
@@ -383,10 +383,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T19:50:37Z",
-            "open_issues": 85,
+            "open_issues": 88,
             "owner": "nanovms",
             "repo": "nanos",
-            "stars": 3240,
+            "stars": 3241,
             "topics": [
               "edge",
               "microservice",
@@ -445,7 +445,7 @@
             "open_issues": 0,
             "owner": "vvaltchev",
             "repo": "tilck",
-            "stars": 3142,
+            "stars": 3141,
             "topics": [
               "acpi",
               "assembly",
@@ -504,11 +504,11 @@
             "id": 27672462,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T04:59:28Z",
+            "last_commit": "2026-12-01T16:56:48Z",
             "open_issues": 6,
             "owner": "PureDarwin",
             "repo": "PureDarwin",
-            "stars": 2962,
+            "stars": 2965,
             "topics": [
               "darwin",
               "hacktoberfest",
@@ -550,11 +550,11 @@
             "id": 221905326,
             "language": "V",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T23:51:20Z",
-            "open_issues": 49,
+            "last_commit": "2026-12-02T09:33:09Z",
+            "open_issues": 50,
             "owner": "vlang",
             "repo": "vinix",
-            "stars": 2726,
+            "stars": 2728,
             "topics": [
               "hacktoberfest",
               "operating-system",
@@ -602,7 +602,7 @@
             "open_issues": 56,
             "owner": "Zeal-Operating-System",
             "repo": "ZealOS",
-            "stars": 2450,
+            "stars": 2455,
             "topics": [
               "holyc",
               "operating-system",
@@ -656,7 +656,7 @@
             "id": 63081862,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-30T20:55:05Z",
+            "last_commit": "2026-12-01T22:31:26Z",
             "open_issues": 221,
             "owner": "managarm",
             "repo": "managarm",
@@ -848,13 +848,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "DragonOS is an operating system developed from scratch using Rust, with Linux compatibility. It is designed for **Serverless** scenarios. ",
+            "description": "Lightweight Rust OS Kernel for the Agent Native Era, with Linux ABI compatibility.",
             "homepage": "https://dragonos.org",
             "id": 448203875,
             "language": "Rust",
             "license": "GPL-2.0",
-            "last_commit": "2026-12-01T04:37:42Z",
-            "open_issues": 152,
+            "last_commit": "2026-12-02T11:58:29Z",
+            "open_issues": 153,
             "owner": "DragonOS-Community",
             "repo": "DragonOS",
             "stars": 1236,
@@ -940,7 +940,7 @@
             "open_issues": 1,
             "owner": "ozkl",
             "repo": "soso",
-            "stars": 998,
+            "stars": 999,
             "topics": [
               "kernel",
               "osdev",
@@ -1007,7 +1007,7 @@
             "open_issues": 1,
             "owner": "ReturnInfinity",
             "repo": "BareMetal",
-            "stars": 934,
+            "stars": 935,
             "topics": [
               "assembly",
               "baremetal",
@@ -1061,7 +1061,7 @@
             "open_issues": 5,
             "owner": "mikaku",
             "repo": "Fiwix",
-            "stars": 708,
+            "stars": 709,
             "topics": [
               "c",
               "i386",
@@ -1146,7 +1146,7 @@
             "id": 102483713,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-30T23:37:48Z",
+            "last_commit": "2026-12-02T01:12:16Z",
             "open_issues": 9,
             "owner": "frednora",
             "repo": "gramado",
@@ -1214,7 +1214,7 @@
             "open_issues": 2,
             "owner": "klange",
             "repo": "ponyos",
-            "stars": 585,
+            "stars": 586,
             "topics": [
               "operating-system",
               "parody",
@@ -1334,7 +1334,7 @@
             "open_issues": 4,
             "owner": "mig-hub",
             "repo": "mikeOS",
-            "stars": 441,
+            "stars": 442,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:53.298Z"
@@ -1382,7 +1382,7 @@
             "id": 746429507,
             "language": "C",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-01T03:32:43Z",
+            "last_commit": "2026-12-01T15:48:34Z",
             "open_issues": 1,
             "owner": "zinnia-os",
             "repo": "zinnia",
@@ -1549,7 +1549,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A from-scratch operating system made without vibecoding",
+            "description": "A from-scratch operating system made with love",
             "homepage": "https://ethereal-os.org",
             "id": 450146946,
             "language": "C",
@@ -1832,7 +1832,7 @@
             "open_issues": 1,
             "owner": "kernkonzept",
             "repo": "l4re-core",
-            "stars": 106,
+            "stars": 107,
             "topics": [
               "arm",
               "l4",
@@ -1946,7 +1946,7 @@
             "open_issues": 0,
             "owner": "ackOS-project",
             "repo": "ackOS",
-            "stars": 92,
+            "stars": 93,
             "topics": [
               "ackos",
               "c-plus-plus",
@@ -1975,7 +1975,7 @@
             "open_issues": 4,
             "owner": "ringgaard",
             "repo": "sanos",
-            "stars": 86,
+            "stars": 87,
             "topics": [
               "kernel",
               "operating-system"
@@ -2135,7 +2135,7 @@
             "id": 908942752,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T20:54:10Z",
+            "last_commit": "2026-12-02T11:52:36Z",
             "open_issues": 0,
             "owner": "tayoky",
             "repo": "stanix",
@@ -2384,8 +2384,8 @@
             "id": 1200572794,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T07:12:18Z",
-            "open_issues": 1016,
+            "last_commit": "2026-12-02T07:16:09Z",
+            "open_issues": 1060,
             "owner": "bad-antics",
             "repo": "lateralus-lang",
             "stars": 14,
@@ -2590,11 +2590,11 @@
                 "id": 2325298,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T21:51:19Z",
+                "last_commit": "2026-12-01T17:57:35Z",
                 "open_issues": 3,
                 "owner": "torvalds",
                 "repo": "linux",
-                "stars": 257346,
+                "stars": 257567,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:53.298Z"
@@ -2615,7 +2615,7 @@
                 "open_issues": 3,
                 "owner": "microsoft",
                 "repo": "MS-DOS",
-                "stars": 32255,
+                "stars": 32257,
                 "topics": [
                   "ms-dos"
                 ]
@@ -2634,11 +2634,11 @@
                 "id": 105627846,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-29T20:46:15Z",
+                "last_commit": "2026-12-02T07:22:08Z",
                 "open_issues": 167,
                 "owner": "reactos",
                 "repo": "reactos",
-                "stars": 18607,
+                "stars": 18611,
                 "topics": [
                   "c",
                   "drivers",
@@ -2669,11 +2669,11 @@
                 "id": 2328181,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T07:10:11Z",
-                "open_issues": 258,
+                "last_commit": "2026-12-02T09:00:29Z",
+                "open_issues": 261,
                 "owner": "freebsd",
                 "repo": "freebsd-src",
-                "stars": 9500,
+                "stars": 9506,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:53.298Z"
@@ -2694,7 +2694,7 @@
                 "open_issues": 1,
                 "owner": "apple-oss-distributions",
                 "repo": "xnu",
-                "stars": 3974,
+                "stars": 3982,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:53.298Z"
@@ -2711,11 +2711,11 @@
                 "id": 66966208,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-12-01T06:50:20Z",
+                "last_commit": "2026-12-02T13:50:18Z",
                 "open_issues": 1,
                 "owner": "openbsd",
                 "repo": "src",
-                "stars": 3952,
+                "stars": 3953,
                 "topics": [
                   "openbsd"
                 ]
@@ -2738,7 +2738,7 @@
                 "open_issues": 130,
                 "owner": "Stichting-MINIX-Research-Foundation",
                 "repo": "minix",
-                "stars": 3539,
+                "stars": 3538,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:53.298Z"
@@ -2755,11 +2755,11 @@
                 "id": 1904156,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T05:00:07Z",
+                "last_commit": "2026-12-02T14:00:06Z",
                 "open_issues": 0,
                 "owner": "haiku",
                 "repo": "haiku",
-                "stars": 2392,
+                "stars": 2393,
                 "topics": [
                   "beos",
                   "haiku",
@@ -2780,11 +2780,11 @@
                 "id": 88439547,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-12-01T04:42:29Z",
+                "last_commit": "2026-12-02T07:59:39Z",
                 "open_issues": 19,
                 "owner": "NetBSD",
                 "repo": "src",
-                "stars": 1024,
+                "stars": 1023,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:53.298Z"
@@ -3062,7 +3062,7 @@
             "open_issues": 1,
             "owner": "xairy",
             "repo": "linux-kernel-exploitation",
-            "stars": 6702,
+            "stars": 6703,
             "topics": [
               "exploit",
               "kernel-exploitation",
@@ -3085,11 +3085,11 @@
             "id": 44087204,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:04:41Z",
-            "open_issues": 668,
+            "last_commit": "2026-12-01T12:21:00Z",
+            "open_issues": 666,
             "owner": "google",
             "repo": "syzkaller",
-            "stars": 6424,
+            "stars": 6423,
             "topics": [
               "fuzz-testing",
               "fuzzer",
@@ -3185,7 +3185,7 @@
                 "id": 563718542,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T17:43:08Z",
+                "last_commit": "2026-12-01T16:27:01Z",
                 "open_issues": 34,
                 "owner": "arighi",
                 "repo": "virtme-ng",
@@ -3290,7 +3290,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:13:34.532Z",
+    "last_updated": "2026-12-02T14:05:00.952Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of operating systems and stuff",
@@ -3298,11 +3298,11 @@
       "id": 82377935,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-11T22:06:14Z",
-      "open_issues": 6,
+      "last_commit": "2026-12-01T07:51:22Z",
+      "open_issues": 3,
       "owner": "jubalh",
       "repo": "awesome-os",
-      "stars": 2329,
+      "stars": 2330,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3315,7 +3315,7 @@
         "osdev"
       ]
     },
-    "original_repository_sha": "1335af8d8eb959dd71b693894495269170a5d337",
+    "original_repository_sha": "34d3468296bc733eb8d8187e1be21e587c562461",
     "enhanced_repository": "enhansome/enhansome-os",
     "enhanced_repository_description": null,
     "title": "Awesome Operating System Stuff with stars"
